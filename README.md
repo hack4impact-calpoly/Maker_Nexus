@@ -23,7 +23,7 @@ The {non-profit name} team consists of {#} Cal Poly students. Over the course of
 - [First Last](https://www.linkedin.com/) - Designer
 - [First Last](https://www.linkedin.com/) - Tech Lead
 - [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Software Developer
+- [Noah Shahraz](https://www.linkedin.com/in/noah-shahraz-8803bb34a) - Software Developer
 
 ## Getting Started And Contributing
 
